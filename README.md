@@ -1,1 +1,1 @@
-## I am an aspiring Aerospace Engineer who has strong coding and technical skills in a variety of software tools. I have been in small roles entailing research, student-led teams, and have comprehensive communication skills. Take a look!
+## 
